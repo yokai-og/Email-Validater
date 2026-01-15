@@ -1,2 +1,2 @@
-# Email-Validater
-A website that can be used to validate any Email ID 
+# email-validator-html-css-js
+ This project can be used to validate emails using the emailvalidation api
